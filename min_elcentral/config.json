@@ -1,0 +1,22 @@
+{
+  "name": "Min elcentral",
+  "version": "0.1.0",
+  "slug": "min_elcentral",
+  "description": "Lokal webbapp for elcentral",
+  "arch": [
+    "amd64",
+    "aarch64",
+    "armv7"
+  ],
+  "startup": "application",
+  "boot": "auto",
+  "init": false,
+  "ingress": true,
+  "ingress_port": 8099,
+  "panel_icon": "mdi:lightning-bolt",
+  "map": [
+    "data:rw"
+  ],
+  "options": {},
+  "schema": {}
+}
